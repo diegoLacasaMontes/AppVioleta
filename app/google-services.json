@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "167007630547",
+    "project_id": "appvioleta-9f5ad",
+    "storage_bucket": "appvioleta-9f5ad.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:167007630547:android:047dccc2c5e3cde98c9026",
+        "android_client_info": {
+          "package_name": "com.iessanalberto.dam2.appvioleta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3saeDTTp18R7WLEgF4jXByg_vhjqV4Wc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
